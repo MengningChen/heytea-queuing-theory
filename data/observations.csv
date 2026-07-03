@@ -1,0 +1,7 @@
+period_start,period_end,cups_ahead_at_start,completed_cups_in_period,arrivals_in_period
+12:00,12:10,13,16,12
+12:10,12:20,9,15,13
+12:20,12:30,7,15,15
+12:30,12:40,7,16,13
+12:40,12:50,4,14,20
+12:50,13:00,10,15,17
